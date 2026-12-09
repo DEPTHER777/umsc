@@ -2666,6 +2666,9 @@ input[type=range].gpu-rng:active:not(:disabled)::-moz-range-thumb,
 input[type=range].gpu-rng.grabbing:not(:disabled)::-moz-range-thumb{transform:scale(1.22);box-shadow:0 2px 8px var(--ac-38)}
 .rng-fill{will-change:transform}
 
+
+#ab .csel-wrap{flex:1;min-width:150px}
+#ab .csel-btn{min-height:38px;border-radius:var(--ui-soft-r,12px)}
 </style>
 </head>
 <body>
@@ -10497,7 +10500,7 @@ async function discoverMusicSource(){
 srcDiscoverBtnEl.onclick=discoverMusicSource;
 srcUrlEl.onkeydown=e=>{if(e.key==='Enter')discoverMusicSource()};
 $$('#settingsMenu [data-i], #lyrPrefsDlg [data-i], .popup [data-i], #audioStudio [data-i]').forEach(b=>setIcon(b,b.dataset.i));
-['#lyrTransLang','#lyrRomScript','#lpDefaultMode','#lpTransLang'].forEach(sel=>upgradeToCustomSelect($(sel)));
+['#lyrTransLang','#lyrRomScript','#lpDefaultMode','#lpTransLang','#reportCat'].forEach(sel=>upgradeToCustomSelect($(sel)));
 mountGpuSlider(seekEl);
 syncRangeFill(seekEl);
 let deferredInstallPrompt=null;
